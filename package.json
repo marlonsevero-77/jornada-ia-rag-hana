@@ -1,0 +1,20 @@
+{
+  "name": "ia-testes",
+  "version": "1.0.0",
+  "description": "",
+  "main": "chat.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@sap/hana-client": "^2.29.25",
+    "dotenv": "^17.4.2"
+  },
+  "allowScripts": {
+    "@sap/hana-client@2.29.25": true
+  }
+}
